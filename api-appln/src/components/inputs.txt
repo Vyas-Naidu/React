@@ -1,0 +1,18 @@
+ https://codeshare.io/5eeJ8K
+
+
+https://jsonplaceholder.typicode.com/users
+https://jsonplaceholder.typicode.com/posts
+https://jsonplaceholder.typicode.com/comments
+https://jsonplaceholder.typicode.com/todos
+https://dummyjson.com/products
+https://dummyjson.com/recipes
+https://dummyjson.com/quotes
+
+
+https://randomuser.me/api/?results=5
+"Accept": "application/json"
+
+
+https://api.github.com/users
+"Accept": "application/vnd.github+json"
