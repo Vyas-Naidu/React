@@ -9,8 +9,11 @@ import Url4 from './components/Url4.jsx'
 import Url5 from './components/Url5.jsx'
 import Url6 from './components/Url6.jsx'
 import Url8 from './components/Url8.jsx'
+import PostEx1 from './components/PostEx1.jsx'
+import DeleteEx1 from './components/DeleteEx1.jsx'
+import PostEx2 from './components/PostEx2.jsx'
 createRoot(document.getElementById('root')).render(
-  <Url6>
-    <App />
-  </Url6>,
+  <PostEx2>
+  
+  </PostEx2>,
 )
