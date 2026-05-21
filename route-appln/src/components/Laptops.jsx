@@ -1,8 +1,9 @@
-import {Link, Outlet} from "react-router-dom"
+import {Link, Outlet, useParams} from "react-router-dom"
 const Laptops = () =>{
+    const {pid,pname,pcost} = useParams();
     return(
         <>
-        <h1> Laptops coming soon...!</h1>
+        <h1>{pid}...{pname}...{pcost}</h1>
         <br /> 
         <Link to="laptops/dell" style={{marginRight:200}}>DELL</Link>
         <Link to="laptops/hp" style={{marginRight:200}}>HP</Link>

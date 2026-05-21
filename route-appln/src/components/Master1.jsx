@@ -10,11 +10,11 @@ const Master1 = () =>{
     return(
         <>
         <BrowserRouter>
-            <Link to={"/laptops"} style={{marginRight:200}}>Laptops</Link>
+            <Link to={"/laptops/111/lap1/10000"} style={{marginRight:200}}>Laptops</Link>
             <Link to={"/mobiles"} style={{marginRight:200}}>Mobiles</Link>
             
             <Routes>
-                <Route path="/laptops" element={<Laptops></Laptops>}>
+                <Route path="/laptops/:pid/:pname/:pcost" element={<Laptops></Laptops>}>
                     <Route path="laptops/dell" element={<Dell></Dell>}></Route>
                     <Route path="laptops/hp" element={<Hp></Hp>}></Route>
                 
